@@ -1,6 +1,6 @@
 import sys, time, numpy as np
 import os; REPO = os.path.abspath(os.path.join(os.path.dirname(__file__), "../.."))
-sys.path.insert(0, f"{REPO}/cpp/bench"); sys.path.insert(0, f"{REPO}/cpp")
+sys.path.insert(0, f"{REPO}/kernel/bench"); sys.path.insert(0, f"{REPO}/kernel")
 from bench_setup import *
 from fbw_fast import FlyByWireNative
 sim = FakeSim(); d = standing(sim, 0.3); st = make_student(); pilot = make_pilot(st)
