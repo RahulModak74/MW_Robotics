@@ -21,7 +21,7 @@ workspace. This directory holds the code from it that is ours: nothing here is t
 The 58 tests are: 7 dance runs (1 clean + noise 0.1/0.2 x 3 seeds) + 21 held-out familiar motions + 30 held-out Kimodo dances,
 student `r7c_mwv3ctl_s100.pt`, filter config D, native C++ filter. Every file below is in this directory unless marked YOU.
 
-**0. You supply (not in this repo, see "Not included")**
+**0. You supply (not in this repo, see "Not included"; the top-level README steps 1-2 generate the student and eval libs)**
 - ProtoMotions checkout -> `$R/third_party/ProtoMotions` (with the G1 tracker checkpoint at `data/pretrained_models/motion_tracker/g1-bones-deploy/inference_last.ckpt`)
 - `r7c_mwv3ctl_s100.pt` -> `$R/protomotions_g1_distillation/students/`
 - `lib_proto_eval_familiar.pt`, `lib_proto_eval_dance.pt` -> `$R/g1_kimodo_data/m500/`

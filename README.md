@@ -11,6 +11,31 @@ NVIDIA's own teacher does.\*** The flight computer is not yet fast enough for a 
 58, and closing that gap is an open problem that we are publishing unfinished, so that you can try:
 [`step1_extraction/cpp_student/`](step1_extraction/cpp_student/README.md).
 
+## How to get the 58/58 result
+
+The result is one 8 MB student (`r7c_mwv3ctl_s100`, trained on 100 motions) driven through ProtoMotions' evaluator with the physics
+flight computer, config D, on 58 tests: a dance clip run 7 times (clean, plus action noise 0.1 and 0.2 with 3 seeds each), 21 unseen
+familiar motions and 30 unseen generated dances. The student alone gets 40/58; the flight computer is what makes it 58/58.
+
+**What you need.** A CPU machine (a gaming laptop is enough), MuJoCo, a ProtoMotions clone with NVIDIA's `g1-bones-deploy` checkpoint,
+and Kimodo for the motions. No weights are shipped (they derive from NVIDIA's model), so you generate them with our scripts.
+
+| # | Step | Files | Time |
+|---|---|---|---|
+| 1 | Generate motions with Kimodo, collect teacher rollouts, make the evaluation libraries `lib_proto_eval_{familiar,dance}.pt` | [`student/kimodo_data/`](step1_extraction/student/kimodo_data/) (`encode_prompts.py`, `gen_motions.py`, then `m500.sh`) | hours |
+| 2 | Train the 100-motion student `r7c_mwv3ctl_s100.pt` (the exact student used) | [`student/kimodo_data/s100_priors.sh`](step1_extraction/student/kimodo_data/s100_priors.sh), `student/ours/train_student_priors.py` | hours |
+| 3a | **Run the 58 tests, Python flight computer** (everything is in this repo) | [`flight_computer/run_fbw_D.sh`](step1_extraction/flight_computer/run_fbw_D.sh) `<path>/r7c_mwv3ctl_s100.pt r7c`, filter in `flight_computer/fbw.py` | ~6 h, 6 threads |
+| 3b | **Or run them with the C++ filter** (same decisions, `FBW_NATIVE_RNG=0`) | [`native58/`](step1_extraction/native58/README.md#reproduce-5858---exact-files-and-steps): `fbw_native58.sh`, `cpp/fbw_kernel.cpp`, `cpp/bench/verify_native.py` | ~3 h, 4 threads |
+| 4 | Count the result: prints per-run success and `TOTAL 58/58` | `native58/scripts/count58.py <run dir>` (the recorded run: [`cpp_student/results/CPP_FULL_STUDENT/score58.py`](step1_extraction/cpp_student/results/CPP_FULL_STUDENT/)) | seconds |
+
+The shortest check needs nothing installed: `python step1_extraction/cpp_student/results/CPP_FULL_STUDENT/score58.py` re-tallies our
+recorded run (nine evaluator logs) to `TOTAL 58/58`, and `RESULTS.txt` next to it has the parity and timing numbers.
+
+**Read this before you start.** The 58/58 was measured on our trained checkpoint. Steps 1-2 are the same recipe, but training is not
+bit-identical, so your student is a new one: report your own count, whether it is 58 or not. Neither version holds the 20 ms control
+step: the flight computer searches 63 candidates per correction, and the ~50 ms figure for 24 threads is an estimate. That is the open
+problem in [`cpp_student/`](step1_extraction/cpp_student/README.md).
+
 [![Student alone (left) falls; the same student + fly-by-wire (right) finishes](step1_extraction/flight_computer/results/video/fbw_D_dance_rescues.jpg)](step1_extraction/flight_computer/results/video/fbw_D_dance_rescues.mp4)
 
 *Unitree G1 in MuJoCo, a dance it never saw, with action noise. Left: the student alone falls. Right: the same student with the
@@ -103,7 +128,7 @@ the ideas still open: [`step1_extraction/cpp_student/`](step1_extraction/cpp_stu
 * **In minutes, any CPU:** `python examples/policy_priors_demo.py 0,1,2,3,4` prints falls in 35 push tests for a plain student
   vs one trained with physics priors (`plain 17–18 | prior 0`, a pendulum; [`docs/BEYOND_THE_TEACHER.md`](docs/BEYOND_THE_TEACHER.md)).
 * **The G1 result:** needs ProtoMotions, MuJoCo, NVIDIA's checkpoint and Kimodo; a gaming laptop is enough, but it is a day's
-  setup. We ship no weights (they derive from NVIDIA's model); the scripts regenerate everything:
+  setup. We ship no weights (they derive from NVIDIA's model); the scripts regenerate everything (see "How to get the 58/58 result" above):
   [`step1_extraction/student/`](step1_extraction/student/README.md#reproduce), then
   [`step1_extraction/flight_computer/run_fbw_D.sh`](step1_extraction/flight_computer/README.md#reproduce).
 

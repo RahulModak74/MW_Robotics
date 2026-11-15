@@ -22,5 +22,6 @@ cd ../../kernel && ./build.sh && cd -
 python time_20ms.py          # per-tick timing; use the performance governor for full-clock numbers
 ```
 The 58-test evaluation itself ran in the private EXPERIMENTA_ROBOTICA workspace (ProtoMotions G1 distillation, `venv_pm`, LAFAN1
-motion data) and takes about 3 h. Its runner (`fbw_native58.sh`) and the parity check (`verify_native.py`) are not part of this
-repository. `logs/` is the recorded output of that run, and `RESULTS.txt` has the parity numbers.
+motion data) and takes about 3 h. Its runner, the parity check and the workspace setup are in
+[`../../../native58/`](../../../native58/README.md) (`scripts/fbw_native58.sh`, `cpp/bench/verify_native.py`, `setup_workspace.sh`);
+the repository's top-level README lists the whole path from motions to the 58-test count. `logs/` is the recorded output of that run, and `RESULTS.txt` has the parity numbers.
