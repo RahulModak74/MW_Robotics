@@ -26,7 +26,7 @@ student `r7c_mwv3ctl_s100.pt`, filter config D, native C++ filter. Every file be
 - `r7c_mwv3ctl_s100.pt` -> `$R/protomotions_g1_distillation/students/`
 - `lib_proto_eval_familiar.pt`, `lib_proto_eval_dance.pt` -> `$R/g1_kimodo_data/m500/`
 - a venv at `$R/venv_pm` (ProtoMotions deps, torch, `mujoco`, `pybind11`, plus a C++17 compiler with OpenMP and Eigen3 headers)
-- the 7 dance motions as `data/g1-kimodo-generated/proto/output_dance.motion` inside the ProtoMotions checkout (`run_eval_prob.sh` resolves `dance` to that path)
+- the dance motion (run 7 times: clean + 2 noise levels x 3 seeds) as `data/g1-kimodo-generated/proto/output_dance.motion` inside the ProtoMotions checkout (`run_eval_prob.sh` resolves `dance` to that path)
 
 **1. Lay out the workspace** (the scripts and bench code assume one root `$R`)
 ```bash
