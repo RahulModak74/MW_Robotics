@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # config D, r7c, 58 tests (7 dance + 21 familiar + 30 dance held-out), native C++ filter
-R=/home/rahul/EXPERIMENTA_ROBOTICA
+R=${R:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)}   # the reproduction workspace (see setup_workspace.sh)
 export FBW_NATIVE=1 FBW_NATIVE_RNG=0 FBW_THREADS=4
 source $R/protomotions_g1_distillation/scripts/fbw_phase3.sh none
 O=$R/eval_prob/fbw_native58; mkdir -p $O
