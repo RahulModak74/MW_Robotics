@@ -49,7 +49,7 @@ python $R/cpp/bench/verify_native.py     # expect [PASS] lines A-D, no [FAIL]
 
 **4. Run the 58 tests** (`scripts/fbw_native58.sh` -> `fbw_phase3.sh` (config D, `dance_jobs`, `run_cfg`) -> `run_eval_prob.sh`
 -> `ours/pm_eval_student.py --fbw` with `FBW_NATIVE=1`, which loads `cpp/fbw_fast.FlyByWireNative`, which loads `fbw_kernel`;
-the filter itself is `ours/fbw.py` semantics, the gate-free config uses `ours/priors.py`, `ours/student_prob.py`, `ours/g1_kin.py`)
+the Python reference filter is `ours/fbw.py`, with `ours/priors.py`, `ours/student_prob.py`, `ours/g1_kin.py` as helpers)
 ```bash
 R=$R bash $R/protomotions_g1_distillation/scripts/fbw_native58.sh
 ```
