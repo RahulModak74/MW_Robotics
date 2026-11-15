@@ -1,0 +1,9 @@
+fbwDn_r7c__dance__n0__s0 /home/rahul/EXPERIMENTA_ROBOTICA/protomotions_g1_distillation/students/r7c_mwv3ctl_s100.pt dance 0 0
+fbwDn_r7c__dance__n0.1__s0 /home/rahul/EXPERIMENTA_ROBOTICA/protomotions_g1_distillation/students/r7c_mwv3ctl_s100.pt dance 0.1 0
+fbwDn_r7c__dance__n0.1__s1 /home/rahul/EXPERIMENTA_ROBOTICA/protomotions_g1_distillation/students/r7c_mwv3ctl_s100.pt dance 0.1 1
+fbwDn_r7c__dance__n0.1__s2 /home/rahul/EXPERIMENTA_ROBOTICA/protomotions_g1_distillation/students/r7c_mwv3ctl_s100.pt dance 0.1 2
+fbwDn_r7c__dance__n0.2__s0 /home/rahul/EXPERIMENTA_ROBOTICA/protomotions_g1_distillation/students/r7c_mwv3ctl_s100.pt dance 0.2 0
+fbwDn_r7c__dance__n0.2__s1 /home/rahul/EXPERIMENTA_ROBOTICA/protomotions_g1_distillation/students/r7c_mwv3ctl_s100.pt dance 0.2 1
+fbwDn_r7c__dance__n0.2__s2 /home/rahul/EXPERIMENTA_ROBOTICA/protomotions_g1_distillation/students/r7c_mwv3ctl_s100.pt dance 0.2 2
+fbwDn_r7c__heldout_kfamiliar__n0__s0 /home/rahul/EXPERIMENTA_ROBOTICA/protomotions_g1_distillation/students/r7c_mwv3ctl_s100.pt /home/rahul/EXPERIMENTA_ROBOTICA/g1_kimodo_data/m500/lib_proto_eval_familiar.pt 0 0
+fbwDn_r7c__heldout_kdance__n0__s0 /home/rahul/EXPERIMENTA_ROBOTICA/protomotions_g1_distillation/students/r7c_mwv3ctl_s100.pt /home/rahul/EXPERIMENTA_ROBOTICA/g1_kimodo_data/m500/lib_proto_eval_dance.pt 0 0

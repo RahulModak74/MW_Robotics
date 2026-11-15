@@ -1,0 +1,186 @@
+INFO:absl:MUJOCO_GL is not set, so an OpenGL backend will be chosen automatically.
+INFO:absl:Successfully imported OpenGL backend: glfw
+INFO:absl:MuJoCo library version is: 3.17.0
+INFO:protomotions.launch.inference:Loading resolved configs from the bundle beside data/pretrained_models/motion_tracker/g1-bones-deploy/inference_last.ckpt
+INFO:protomotions.launch.inference:Switching simulator from 'isaaclab' (training) to 'mujoco' (inference)
+INFO:protomotions.simulator.factory:Updating simulator config from training to use 'mujoco' for inference
+INFO:protomotions.simulator.factory:  use_implicit_pd -> True (new field, default value)
+INFO:protomotions.simulator.factory:  _target_ -> protomotions.simulator.mujoco.simulator.MujocoSimulator
+INFO:protomotions.simulator.factory:  w_last -> False
+INFO:protomotions.simulator.factory:  sim params -> mujoco (fps=1000)
+INFO:protomotions.utils.config_builder:Loading experiment module from: data/pretrained_models/motion_tracker/g1-bones-deploy/experiment_config.py
+INFO:protomotions.utils.config_utils:Applied 4 config override(s): ['motion_lib.motion_file', 'motion_lib.motion_file_shard_indices', 'simulator.headless', 'simulator.num_envs']
+INFO:protomotions.simulator.mujoco.simulator:Loading MuJoCo model from: /tmp/protomotions-robot-wj7fady0/g1_holo_compat.xml
+INFO:protomotions.simulator.mujoco.simulator:  Stripped <sensor> element from MJCF
+INFO:protomotions.simulator.mujoco.simulator:  Added 1 projectile bodies to MJCF
+INFO:protomotions.simulator.mujoco.simulator:MuJoCo simulator initialized: 35 bodies, 43 qpos, 41 qvel, 29 actuators, 1 projectiles (qpos_start=36, qvel_start=35)
+INFO:protomotions.envs.base_env.build:BaseEnv wiring
+  advance owners (step order): motion, controls, spawn
+  publish owners (context producers):
+    state: 100 names (current.rigid_body_rot, current.rigid_body_ang_vel, current.dof_pos, current.dof_vel, ...)
+    terrain: 3 names (terrain.height_points, terrain.height_samples, terrain.horizontal_scale)
+    scene: 0 names
+    contacts: 3 names (contact_forces, contact_body_index, contact_partner_index)
+    episode: 1 names (progress_buf)
+    contact_memory: 1 names (prev_contact_force_magnitudes)
+    static: 2 names (contact_body_ids, non_termination_contact_body_ids)
+    control/mimic: 28 names (mimic.ref_state.dof_pos, mimic.ref_state.dof_vel, mimic.ref_state.rigid_body_pos, mimic.ref_state.rigid_body_rot, ...)
+  row owners (reset clears): episode, contact_memory, action_stage
+  snapshot owners (restore order): sim_physical, history, sensors, episode, spawn, motion, action_stage, contact_memory, obs_cache, sim_runtime, controls, randomness
+INFO:protomotions.agents.base_agent.agent:Materializing lazy modules...
+Initial heightfield size: 2800x3100 = 8680000 vertices
+Optimizing mesh by merging flat regions...
+Optimized mesh vertex count: 56
+Loading motions from yaml/npy file or Directory of motions which is slower
+data/g1-kimodo-generated/proto/output_dance.motion
+Loading 1/1 motion files: data/g1-kimodo-generated/proto/output_dance.motion
+Loaded 1 motions with a total length of 4.967s.
+Creating empty SceneLib (no scenes)
+Smoothing contact labels with window size 7...
+Contact smoothing complete for 1 motions. Contacts are now float values in [0, 1].
+  Added visual settings to MJCF
+  Added scene textures/materials to MJCF
+  Added ground plane to MJCF
+  Added directional light to MJCF
+MuJoCo timestep: 0.0010s (1000Hz)
+MuJoCo integrator: mjINT_EULER
+  Zeroed passive forces: 31 joints stiffness, 41 DOFs damping
+  Joint 'left_hip_pitch_joint' DOF[0]: armature 0.010178 -> 0.010178, frictionloss -> 0.0
+  Joint 'left_hip_roll_joint' DOF[1]: armature 0.025102 -> 0.025102, frictionloss -> 0.0
+  Joint 'left_hip_yaw_joint' DOF[2]: armature 0.010178 -> 0.010178, frictionloss -> 0.0
+  Joint 'left_knee_joint' DOF[3]: armature 0.025102 -> 0.025102, frictionloss -> 0.0
+  Joint 'left_ankle_pitch_joint' DOF[4]: armature 0.007219 -> 0.007219, frictionloss -> 0.0
+  Joint 'left_ankle_roll_joint' DOF[5]: armature 0.007219 -> 0.007219, frictionloss -> 0.0
+  Joint 'right_hip_pitch_joint' DOF[6]: armature 0.010178 -> 0.010178, frictionloss -> 0.0
+  Joint 'right_hip_roll_joint' DOF[7]: armature 0.025102 -> 0.025102, frictionloss -> 0.0
+  Joint 'right_hip_yaw_joint' DOF[8]: armature 0.010178 -> 0.010178, frictionloss -> 0.0
+  Joint 'right_knee_joint' DOF[9]: armature 0.025102 -> 0.025102, frictionloss -> 0.0
+  Joint 'right_ankle_pitch_joint' DOF[10]: armature 0.007219 -> 0.007219, frictionloss -> 0.0
+  Joint 'right_ankle_roll_joint' DOF[11]: armature 0.007219 -> 0.007219, frictionloss -> 0.0
+  Joint 'waist_yaw_joint' DOF[12]: armature 0.010178 -> 0.010178, frictionloss -> 0.0
+  Joint 'waist_roll_joint' DOF[13]: armature 0.007219 -> 0.007219, frictionloss -> 0.0
+  Joint 'waist_pitch_joint' DOF[14]: armature 0.007219 -> 0.007219, frictionloss -> 0.0
+  Joint 'left_shoulder_pitch_joint' DOF[15]: armature 0.003610 -> 0.003610, frictionloss -> 0.0
+  Joint 'left_shoulder_roll_joint' DOF[16]: armature 0.003610 -> 0.003610, frictionloss -> 0.0
+  Joint 'left_shoulder_yaw_joint' DOF[17]: armature 0.003610 -> 0.003610, frictionloss -> 0.0
+  Joint 'left_elbow_joint' DOF[18]: armature 0.003610 -> 0.003610, frictionloss -> 0.0
+  Joint 'left_wrist_roll_joint' DOF[19]: armature 0.003610 -> 0.003610, frictionloss -> 0.0
+  Joint 'left_wrist_pitch_joint' DOF[20]: armature 0.004250 -> 0.004250, frictionloss -> 0.0
+  Joint 'left_wrist_yaw_joint' DOF[21]: armature 0.004250 -> 0.004250, frictionloss -> 0.0
+  Joint 'right_shoulder_pitch_joint' DOF[22]: armature 0.003610 -> 0.003610, frictionloss -> 0.0
+  Joint 'right_shoulder_roll_joint' DOF[23]: armature 0.003610 -> 0.003610, frictionloss -> 0.0
+  Joint 'right_shoulder_yaw_joint' DOF[24]: armature 0.003610 -> 0.003610, frictionloss -> 0.0
+  Joint 'right_elbow_joint' DOF[25]: armature 0.003610 -> 0.003610, frictionloss -> 0.0
+  Joint 'right_wrist_roll_joint' DOF[26]: armature 0.003610 -> 0.003610, frictionloss -> 0.0
+  Joint 'right_wrist_pitch_joint' DOF[27]: armature 0.004250 -> 0.004250, frictionloss -> 0.0
+  Joint 'right_wrist_yaw_joint' DOF[28]: armature 0.004250 -> 0.004250, frictionloss -> 0.0
+  Actuator[0] 'left_hip_pitch_joint' -> joint 'left_hip_pitch_joint' -> DOF[0]
+  Actuator[1] 'left_hip_roll_joint' -> joint 'left_hip_roll_joint' -> DOF[1]
+  Actuator[2] 'left_hip_yaw_joint' -> joint 'left_hip_yaw_joint' -> DOF[2]
+  Actuator[3] 'left_knee_joint' -> joint 'left_knee_joint' -> DOF[3]
+  Actuator[4] 'left_ankle_pitch_joint' -> joint 'left_ankle_pitch_joint' -> DOF[4]
+  Actuator[5] 'left_ankle_roll_joint' -> joint 'left_ankle_roll_joint' -> DOF[5]
+  Actuator[6] 'right_hip_pitch_joint' -> joint 'right_hip_pitch_joint' -> DOF[6]
+  Actuator[7] 'right_hip_roll_joint' -> joint 'right_hip_roll_joint' -> DOF[7]
+  Actuator[8] 'right_hip_yaw_joint' -> joint 'right_hip_yaw_joint' -> DOF[8]
+  Actuator[9] 'right_knee_joint' -> joint 'right_knee_joint' -> DOF[9]
+  Actuator[10] 'right_ankle_pitch_joint' -> joint 'right_ankle_pitch_joint' -> DOF[10]
+  Actuator[11] 'right_ankle_roll_joint' -> joint 'right_ankle_roll_joint' -> DOF[11]
+  Actuator[12] 'waist_yaw_joint' -> joint 'waist_yaw_joint' -> DOF[12]
+  Actuator[13] 'waist_roll_joint' -> joint 'waist_roll_joint' -> DOF[13]
+  Actuator[14] 'waist_pitch_joint' -> joint 'waist_pitch_joint' -> DOF[14]
+  Actuator[15] 'left_shoulder_pitch_joint' -> joint 'left_shoulder_pitch_joint' -> DOF[15]
+  Actuator[16] 'left_shoulder_roll_joint' -> joint 'left_shoulder_roll_joint' -> DOF[16]
+  Actuator[17] 'left_shoulder_yaw_joint' -> joint 'left_shoulder_yaw_joint' -> DOF[17]
+  Actuator[18] 'left_elbow_joint' -> joint 'left_elbow_joint' -> DOF[18]
+  Actuator[19] 'left_wrist_roll_joint' -> joint 'left_wrist_roll_joint' -> DOF[19]
+  Actuator[20] 'left_wrist_pitch_joint' -> joint 'left_wrist_pitch_joint' -> DOF[20]
+  Actuator[21] 'left_wrist_yaw_joint' -> joint 'left_wrist_yaw_joint' -> DOF[21]
+  Actuator[22] 'right_shoulder_pitch_joint' -> joint 'right_shoulder_pitch_joint' -> DOF[22]
+  Actuator[23] 'right_shoulder_roll_joint' -> joint 'right_shoulder_roll_joint' -> DOF[23]
+  Actuator[24] 'right_shoulder_yaw_joint' -> joint 'right_shoulder_yaw_joint' -> DOF[24]
+  Actuator[25] 'right_elbow_joint' -> joint 'right_elbow_joint' -> DOF[25]
+  Actuator[26] 'right_wrist_roll_joint' -> joint 'right_wrist_roll_joint' -> DOF[26]
+  Actuator[27] 'right_wrist_pitch_joint' -> joint 'right_wrist_pitch_joint' -> DOF[27]
+  Actuator[28] 'right_wrist_yaw_joint' -> joint 'right_wrist_yaw_joint' -> DOF[28]
+  DOF-to-actuator mapping built (29 DOFs -> 29 actuators)
+  Actuator 'left_hip_pitch_joint' -> PD: kp=40.18, kd=2.56, effort_limit=88
+  Actuator 'left_hip_roll_joint' -> PD: kp=99.10, kd=6.31, effort_limit=139
+  Actuator 'left_hip_yaw_joint' -> PD: kp=40.18, kd=2.56, effort_limit=88
+  Actuator 'left_knee_joint' -> PD: kp=99.10, kd=6.31, effort_limit=139
+  Actuator 'left_ankle_pitch_joint' -> PD: kp=28.50, kd=1.81, effort_limit=50
+  Actuator 'left_ankle_roll_joint' -> PD: kp=28.50, kd=1.81, effort_limit=50
+  Actuator 'right_hip_pitch_joint' -> PD: kp=40.18, kd=2.56, effort_limit=88
+  Actuator 'right_hip_roll_joint' -> PD: kp=99.10, kd=6.31, effort_limit=139
+  Actuator 'right_hip_yaw_joint' -> PD: kp=40.18, kd=2.56, effort_limit=88
+  Actuator 'right_knee_joint' -> PD: kp=99.10, kd=6.31, effort_limit=139
+  Actuator 'right_ankle_pitch_joint' -> PD: kp=28.50, kd=1.81, effort_limit=50
+  Actuator 'right_ankle_roll_joint' -> PD: kp=28.50, kd=1.81, effort_limit=50
+  Actuator 'waist_yaw_joint' -> PD: kp=40.18, kd=2.56, effort_limit=88
+  Actuator 'waist_roll_joint' -> PD: kp=28.50, kd=1.81, effort_limit=50
+  Actuator 'waist_pitch_joint' -> PD: kp=28.50, kd=1.81, effort_limit=50
+  Actuator 'left_shoulder_pitch_joint' -> PD: kp=14.25, kd=0.91, effort_limit=25
+  Actuator 'left_shoulder_roll_joint' -> PD: kp=14.25, kd=0.91, effort_limit=25
+  Actuator 'left_shoulder_yaw_joint' -> PD: kp=14.25, kd=0.91, effort_limit=25
+  Actuator 'left_elbow_joint' -> PD: kp=14.25, kd=0.91, effort_limit=25
+  Actuator 'left_wrist_roll_joint' -> PD: kp=14.25, kd=0.91, effort_limit=25
+  Actuator 'left_wrist_pitch_joint' -> PD: kp=16.78, kd=1.07, effort_limit=5
+  Actuator 'left_wrist_yaw_joint' -> PD: kp=16.78, kd=1.07, effort_limit=5
+  Actuator 'right_shoulder_pitch_joint' -> PD: kp=14.25, kd=0.91, effort_limit=25
+  Actuator 'right_shoulder_roll_joint' -> PD: kp=14.25, kd=0.91, effort_limit=25
+  Actuator 'right_shoulder_yaw_joint' -> PD: kp=14.25, kd=0.91, effort_limit=25
+  Actuator 'right_elbow_joint' -> PD: kp=14.25, kd=0.91, effort_limit=25
+  Actuator 'right_wrist_roll_joint' -> PD: kp=14.25, kd=0.91, effort_limit=25
+  Actuator 'right_wrist_pitch_joint' -> PD: kp=16.78, kd=1.07, effort_limit=5
+  Actuator 'right_wrist_yaw_joint' -> PD: kp=16.78, kd=1.07, effort_limit=5
+  Configured all actuators as position (PD) controllers
+Loading model from checkpoint: /home/rahul/EXPERIMENTA_ROBOTICA/third_party/ProtoMotions/data/pretrained_models/motion_tracker/g1-bones-deploy/inference_last.ckpt
+Evaluating motions 0 to 1, out of total 1
+[fbw] on: {'H': 20, 'N': 64, 'threads': 4, 'sig_leg': 0.25, 'sig_waist': 0.2, 'sig_arm': 0.35, 'cp_tol': 0.05, 'up_min': 0.643, 'z_min': 0.6, 'spin_max': 3.0, 'w_cp': 50.0, 'w_up': 50.0, 'w_z': 0.0, 'w_spin': 0.0, 'w_fall': 1000.0, 'S': 4, 'la_noise': 0.1, 'temp': 0.5, 'elites': 4, 'iters': 1, 'w_dev': 1.0, 'quiet': 1.0, 'seed': 0, 'fall': 1, 'keep_warm': 0, 'la_dt': 0.0, 'h_corr': 20}
+  [Step 1] OK | root_pos=[170.60, 154.40, 0.84] root_quat=[1.00, -0.01, 0.01, 0.01] root_vel=[0.03, -0.02, -0.21] | max_dof_pos=0.902 max_dof_vel=11.565 max_ctrl=0.8 ncon=1
+  [Step 101] OK | root_pos=[170.37, 154.19, 0.75] root_quat=[0.91, 0.05, 0.05, -0.42] root_vel=[-0.24, 0.23, 0.04] | max_dof_pos=1.239 max_dof_vel=5.378 max_ctrl=1.4 ncon=5
+  [Step 201] OK | root_pos=[170.08, 154.05, 0.78] root_quat=[1.00, -0.04, 0.02, -0.04] root_vel=[0.03, -0.04, -0.01] | max_dof_pos=1.199 max_dof_vel=8.907 max_ctrl=1.5 ncon=3
+Smoothness metric: normalized_jerk_mean, value: 16485.533203125
+Smoothness metric: high_jerk_frame_percentage_mean, value: 100.0
+Action smoothness: mean_delta=0.1607 rad (9.21°), max_delta=0.5916 rad (33.89°)
+Predicted MotionLib saved to data/pretrained_models/motion_tracker/g1-bones-deploy/results/predicted_motion_lib_epoch_0.pt
+
+============================================================
+EVALUATION RESULTS
+============================================================
+  eval/action_delta_max_deg: 33.893510
+  eval/action_delta_max_rad: 0.591553
+  eval/action_delta_mean_deg: 9.206326
+  eval/action_delta_mean_rad: 0.160681
+  eval/action_rate_mean_rad_s: 8.034028
+  eval/anchor_height_error/failure_rate: 0.000000
+  eval/anchor_height_error/max: 0.089639
+  eval/anchor_height_error/mean: 0.041972
+  eval/anchor_height_error/min: 0.000032
+  eval/anchor_ori/max: 0.055665
+  eval/anchor_ori/mean: 0.013127
+  eval/anchor_ori/min: 0.000021
+  eval/gr_error/max: 0.870098
+  eval/gr_error/mean: 0.536034
+  eval/gr_error/min: 0.055454
+  eval/gt_error/max: 0.590100
+  eval/gt_error/mean: 0.317253
+  eval/gt_error/min: 0.041360
+  eval/high_jerk_frame_percentage_mean: 100.000000
+  eval/max_joint_error/max: 0.744915
+  eval/max_joint_error/mean: 0.443175
+  eval/max_joint_error/min: 0.050851
+  eval/normalized_jerk_mean: 16485.533203
+  eval/num_evaluated: 1.000000
+  eval/relative_body_pos/max: 0.580804
+  eval/relative_body_pos/mean: 0.211234
+  eval/relative_body_pos/min: 0.013049
+  eval/success_rate: 1.000000
+  Items Evaluated: 1
+============================================================
+  Overall Score: 1.000000
+============================================================
+
+[run] steps 248 fail_step -1
+[fbw] steps 248 interventions 148 prior one-step max|err| 1.58e-08 (median 6.11e-09)
+[uq] saved 248 steps, fail_step=-1 -> /home/rahul/EXPERIMENTA_ROBOTICA/eval_prob/fbw_native58/fbwDn_r7c__dance__n0.1__s0.npz

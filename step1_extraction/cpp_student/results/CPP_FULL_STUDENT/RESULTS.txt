@@ -1,0 +1,30 @@
+CPP_FULL_STUDENT - the whole fly-by-wire filter in C++ (cpp/fbw_kernel.cpp, cpp/fbw_fast.py::FlyByWireNative)
+Measured 2026-11-14 on the laptop (12 threads, governor = powersave), config D, student r7c_mwv3ctl_s100.
+
+58-TEST PROTOCOL (FBW_NATIVE=1, FBW_NATIVE_RNG=0, FBW_THREADS=4, nice 10; scripts/fbw_native58.sh)       one pass each
+  dance, 7 runs (noise 0 / 0.1 x3 seeds / 0.2 x3 seeds)   7/7
+  held-out familiar (21 clips)                             21/21
+  held-out Kimodo dances (30 clips)                        30/30
+  TOTAL                                                    58/58      (student alone 40/58; Python filter D recorded 58/58)
+  reproduce the tally: python score58.py        wall time of the run: 09:43 -> 12:42 (about 3 h)
+
+CORRECTNESS (cpp/bench/verify_native.py, random-weight r7c-architecture student)
+  parity vs fbw.py, 40 ticks: same decision 40/40, max sent-command diff 5.4e-11 rad, pred-violation diff 4e-10
+  quiet case: command == pilot exactly; own-RNG + 2 CE iterations: same decision 20/20, inside joint limits; reset clears warm start
+  cpp/bench/verify.py (the older _score checks) unchanged after the refactor.
+  CAVEAT: in the real closed loop the intervention count differs a little from the Python filter (124 vs 127 of 248 steps, clean dance);
+  both succeed. Per-tick parity is exact, whole-episode parity is not.
+
+20 ms (time_20ms.py, powersave governor, B=1 rollout for quiet)
+  quiet tick       1 thread 31 ms | 4 threads 61 ms | 6 threads 110 ms   (threads do not help one rollout)
+  correction tick  1 thread 2.3 s | 4 threads 1.06 s | 6 threads 0.79 s
+  => does NOT hold 20 ms on this machine as measured. Quiet ticks should at full clock (async README: ~13 ms); corrections cannot
+     (63 x 400 mj_step ~ 0.8 s of physics) - they need async, or many physical cores plus running the plan and corrections together.
+  Estimate, NOT measured: 24 threads at full clock ~50 ms per correction tick; 64+ physical cores ~13-26 ms.
+
+SPEED vs PYTHON
+  No clean per-step comparison was taken inside the evaluator. Noisy runs: about equal wall time (8.5 vs 8.7 min); clean run about
+  2.5 min native. Earlier kernel benchmark (cpp/README.md): quiet 110 -> 25 ms, clean correction 2.9 -> 0.63 s. Not verified end to end.
+
+NOT CLAIMED
+  one pass per run / one seed per held-out set; random-weight student for the unit tests; no full-clock timing; no 24-core test.
