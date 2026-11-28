@@ -21,7 +21,7 @@ team anywhere can build a complete humanoid stack on one laptop.
 | Fully calculated policy (no network) | 12/58 today: the open challenge to remove the shape restriction |
 
 **Democratization of humanoid bodies:** the distilled MW student runs on a half-size wood humanoid with no retraining, scoring 46/58
-alone in NVIDIA's evaluator. See [`TRANSFER_POLICIES/indigenous_robot/`](TRANSFER_POLICIES/indigenous_robot/README.md).
+alone and 56/58 with MW fly-by-wire 2 in NVIDIA's evaluator. See [`TRANSFER_POLICIES/indigenous_robot/`](TRANSFER_POLICIES/indigenous_robot/README.md).
 
 All the code for this work (distillation, the FBW flight computer, the calculated policy, the hold harness and the book) lives in
 `TRANSFER_POLICIES/`, with every path set in one `env.sh`.

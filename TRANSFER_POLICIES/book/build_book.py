@@ -134,7 +134,7 @@ B.append(f'''<section class="chap"><h1 style="font-size:22pt;color:var(--blue)">
 ["<b>Calculated translator</b>", G("DONE · VERIFIED"), f"Ports to any height and mass of the same shape; 1 ft / 10 kg run matches the G1 to {GAP:.0e} rad"],
 ["<b>Shape checker</b>", G("DONE"), "Reads any MuJoCo model and says: same shape, same topology with deviations, or different shape"],
 ["<b>Fully calculated policy</b>", A("OPEN CHALLENGE"), "No network at all: 12/58 today (gestures 7/8, walking 0/8); the route to a calculated .npz is chapter 11"],
-["<b>Slower control loop</b>", Bd("MEASURED"), (f"G1 at 35 Hz (the 0.65 m robot's 50 Hz loop): {H7[3]}/58 alone against {H5[3]}/58 at 50 Hz in the same harness" if H7 and H5 else "running")],
+["<b>Slower control loop</b>", Bd("MEASURED"), (f"G1 at 35 Hz (the 0.65 m robot's 50 Hz loop): {H7[3]}/58 alone against {H5[3]}/58 at 50 Hz in the same harness" + (f"; {H7F2[3]}/58 with MW fly-by-wire 2" if H7F2 else "") if H7 and H5 else "running")],
 ["<b>Real hardware</b>", A("NEXT"), "Motors, mass distribution, latency and backlash are the real-life deviations; each maps to a G1 run (chapter 8)"]])}</section>''')
 
 TOC = [("PART 1 · DISTILLATION", ["1 · Teacher and student: what is distilled, and why", "2 · Recording the teacher", "3 · Training the student", "4 · The student as numbers: the .npz and the 29 actions"]),
@@ -505,7 +505,7 @@ hrow("Student alone, 50 Hz (hold harness)", H5, "HOLD 5, paired baseline."),
 hrow("Student alone, 35 Hz (hold harness)", H7, "HOLD 7 = 0.65 m robot at 50 Hz."),
 hrow("Student + FBW_2, 35 Hz", H7F2, "HOLD 7 with the gated filter.")], "small")}
 <h2>What the 35 Hz result means for porting</h2>
-<p>A 0.65 m robot of the G1's shape should, for an exact port, run its loop at 70.7 Hz. Running it at a plain 50 Hz equals the G1 at 35.7 Hz. The paired test shows the student is not hurt by that: {f"{H7[3]}/58 against {H5[3]}/58" if H7 and H5 else "see the table"}. The gain sits in the dance clip ({f"{H7[0]}/7 against {H5[0]}/7" if H7 and H5 else ""}) and the generated dances ({f"{H7[2]}/30 against {H5[2]}/30" if H7 and H5 else ""}). The familiar motions dropped slightly ({f"{H7[1]}/21 against {H5[1]}/21" if H7 and H5 else ""}). The 50 Hz harness baseline (38/58) sits 2 below the original 40/58 because the dance clip is rounding-chaotic. The paired comparison is the honest one.</p>
+<p>A 0.65 m robot of the G1's shape should, for an exact port, run its loop at 70.7 Hz. Running it at a plain 50 Hz equals the G1 at 35.7 Hz. The paired test shows the student is not hurt by that: {f"{H7[3]}/58 against {H5[3]}/58" if H7 and H5 else "see the table"}. The gain sits in the dance clip ({f"{H7[0]}/7 against {H5[0]}/7" if H7 and H5 else ""}) and the generated dances ({f"{H7[2]}/30 against {H5[2]}/30" if H7 and H5 else ""}). The familiar motions dropped slightly ({f"{H7[1]}/21 against {H5[1]}/21" if H7 and H5 else ""}). The 50 Hz harness baseline (38/58) sits 2 below the original 40/58 because the dance clip is rounding-chaotic. The paired comparison is the honest one. {f"With MW fly-by-wire 2 on the same 35.7 Hz loop the small robot scores <b>{H7F2[3]}/58</b> ({H7F2[1]}/21 familiar, {H7F2[2]}/30 dances, {H7F2[0]}/7 dance clip). On the familiar motions and dances the gate opens on 12–17 % of decisions and the filter changes the action on 5–8 %; the student flies the rest. The G1 at 50 Hz reaches 58/58, so the slower loop costs at most 2 tests with the flight computer on." if H7F2 else ""}</p>
 <p>For the 1 ft robot, a 50 Hz loop equals the G1 at 24 Hz (HOLD 10). That is the next run of the same harness. Alternatively the small robot runs its loop at 104 Hz, which a microcontroller-plus-CPU stack can do.</p></section>''')
 
 FBW_ARCH = """ 349 sensed numbers x
@@ -712,9 +712,10 @@ high5_s0.npz      10168 clean steps | target error mean 0.59 deg, p95 1.90 deg
 jumpjack_s0.npz   10098 clean steps | target error mean 0.85 deg, p95 2.53 deg
 dance_s0.npz      10168 clean steps | target error mean 6.36 deg, p95 17.57 deg
 
-$ cat results/58/h5_50hz/summary.txt results/58/h7_35hz/summary.txt
+$ cat results/58/h5_50hz/summary.txt results/58/h7_35hz/summary.txt results/58/h7_35hz_fbw2/summary.txt
 h5_50hz (HOLD 5 ): dance clip 0/7, familiar 18/21, generated dances 20/30, TOTAL 38/58
-h7_35hz (HOLD 7 ): dance clip 5/7, familiar 16/21, generated dances 25/30, TOTAL 46/58</pre>
+h7_35hz (HOLD 7 ): dance clip 5/7, familiar 16/21, generated dances 25/30, TOTAL 46/58
+h7_35hz_fbw2 (HOLD 7 --fbw2): dance clip 6/7, familiar 21/21, generated dances 29/30, TOTAL 56/58</pre>
 <h2>Getting a student checkpoint</h2>
 <p>Install ProtoMotions with NVIDIA's public G1 tracker (<code>g1-bones-deploy</code>). Record with <code>pm_collect.py</code> and train with the chapter 3 command. That gives your own <code>r7c</code>-style student in minutes. The distilled weights derive from NVIDIA's checkpoint and travel under the NVIDIA Open Model License with it, so each user builds the .npz locally with <code>export_npz.py</code>.</p></section>''')
 

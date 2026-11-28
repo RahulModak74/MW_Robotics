@@ -13,7 +13,7 @@ a college team anywhere can build a complete humanoid stack on one laptop and mo
 | FBW_2: the student's own uncertainty opens the gate | 58/58; physics look-ahead on 21 % of steps; median decision 2.6 ms on a CPU |
 | `.pt` → `.npz` | 1,178,546 numbers, 4.72 MB; NumPy matches PyTorch to 7.7e-7; readable in 15 lines |
 | Port to a 1 ft (0.305 m), 10 kg humanoid of the G1 shape | joint angles match the G1 run to 8e-7 rad over 3 s with a shove; torques exactly × 0.0693 |
-| G1 at 35 Hz (= 0.65 m robot at 50 Hz), ProtoMotions evaluator | 46/58 alone vs 38/58 at 50 Hz in the same harness |
+| G1 at 35 Hz (= 0.65 m robot at 50 Hz), ProtoMotions evaluator | 46/58 alone vs 38/58 at 50 Hz in the same harness; **56/58 with MW fly-by-wire 2** |
 | Fully calculated policy (no network, 1.8 kB) | 12/58; gestures 7/8; walking 0/8. The open challenge, chapter 11 |
 
 **What this folder gives you and what comes next.** The translator ports the student to any size of the G1's *shape* by calculation.
@@ -22,7 +22,7 @@ works today as a one-time job (new motions, teacher, physics numbers and Isaac v
 shape ports by calculation.
 
 ### A new body, the same policy: the indigenous robot
-The MW student distilled from NVIDIA's G1 teacher runs on a **half-size humanoid (0.65 m, ~3.5 kg, wood links, a motor at every joint) with no retraining**. It is moved to the new body by dynamic similarity (lengths × s, masses × ms, time × √s), and tested in NVIDIA's own ProtoMotions evaluator. On the small robot's 50 Hz loop the student alone scores **46/58** (38/58 for the G1 at 50 Hz in the same harness), so the slower loop costs nothing. On the video motions, MW fly-by-wire 2 turns the one fall (exercise_060) into a finish; fly-by-wire 2 on all 58: running. Phase 0 sizes the motors from the teacher's own torques: legs ≤ 8.1 Nm, arms ≤ 1.6 Nm. With the teacher already trained, the hard part of humanoid robotics is the body, and this lets anyone design a smaller plastic or wood body in the G1's shape and test it in simulation with a working policy on day one. → [indigenous_robot/](indigenous_robot/README.md) · [video](indigenous_robot/results/video/indigenous_robot_mw_student.mp4)
+The MW student distilled from NVIDIA's G1 teacher runs on a **half-size humanoid (0.65 m, ~3.5 kg, wood links, a motor at every joint) with no retraining**. It is moved to the new body by dynamic similarity (lengths × s, masses × ms, time × √s), and tested in NVIDIA's own ProtoMotions evaluator. On the small robot's 50 Hz loop the student alone scores **46/58** (38/58 for the G1 at 50 Hz in the same harness), so the slower loop costs nothing. With MW fly-by-wire 2 it scores **56/58** (21/21 familiar, 29/30 dances), and on the video it turns the one fall (exercise_060) into a finish. Phase 0 sizes the motors from the teacher's own torques: legs ≤ 8.1 Nm, arms ≤ 1.6 Nm. With the teacher already trained, the hard part of humanoid robotics is the body, and this lets anyone design a smaller plastic or wood body in the G1's shape and test it in simulation with a working policy on day one. → [indigenous_robot/](indigenous_robot/README.md) · [video](indigenous_robot/results/video/indigenous_robot_mw_student.mp4)
 
 ## Layout
 | Path | What |

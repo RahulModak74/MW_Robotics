@@ -20,9 +20,9 @@ first, and try it in simulation with a working policy on day one.
 |---|---|---|---|---|
 | Student alone, G1 at 50 Hz (same harness) | 0/7 | 18/21 | 20/30 | 38/58 |
 | **Student alone, small robot's 50 Hz loop** | **5/7** | **16/21** | **25/30** | **46/58** |
-| Student + MW fly-by-wire 2, small robot's 50 Hz loop | | | | *running* |
+| **Student + MW fly-by-wire 2, small robot's 50 Hz loop** | **6/7** | **21/21** | **29/30** | **56/58** |
 
-On the G1, the student with fly-by-wire 2 scores 58/58. Single runs of the dance clip are sensitive to rounding, so the +8 for
+With fly-by-wire 2 the small robot passes every familiar motion and 29 of 30 dances. On the familiar motions and dances, its warning is on for 12–17 % of decisions and it changes the action on only 5–8 %, so the student does nearly all the flying. (On the G1 at 50 Hz, the same setup scores 58/58.) Single runs of the dance clip are sensitive to rounding, so the +8 for
 the small robot's loop is not claimed as a gain until repeat seeds confirm it. What it does show: the slower loop costs nothing.
 
 **Video motions** (`results/video/`, real time for the 0.65 m robot):
@@ -49,7 +49,7 @@ of a G1 run in the real evaluator:
 
 | Small-robot deviation | Equivalent G1 run |
 |---|---|
-| 50 Hz control loop (instead of 70.7 Hz) | G1 decided every 28 ms (35.7 Hz) — **tested: 46/58 alone** |
+| 50 Hz control loop (instead of 70.7 Hz) | G1 decided every 28 ms (35.7 Hz) — **tested: 46/58 alone, 56/58 with fly-by-wire 2** |
 | Motor torque cap C | G1 cap C / (ms·s) |
 | Real mass distribution (motors at joints) | G1 link masses moved the same way |
 | Rotor inertia, friction, backlash, latency | The same changes, scaled, on the G1 |
@@ -86,5 +86,5 @@ Each evaluator job uses one core and about 1.7 GB of RAM. `PAR` sets how many ru
 
 ## Next
 
-Fly-by-wire 2 on all 58 tests at the small robot's loop, then torque caps, mass distribution, rotor inertia and latency, each as
+Torque caps, mass distribution, rotor inertia and latency, each as
 its equivalent G1 run. When all pass together, the body design is released with the rest of TRANSFER_POLICIES.
