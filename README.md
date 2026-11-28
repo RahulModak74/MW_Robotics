@@ -6,6 +6,26 @@ Today's best humanoid controllers are data policies: very large networks trained
 centres. We are trying a different route. Keep the policy small enough for any CPU, write down the physics the robot must obey
 (balance, capture point, torso upright), and let that physics do the safety work at run time. The policy and its flight computer need no GPU to run.
 
+## ★ Start here: [`TRANSFER_POLICIES/`](TRANSFER_POLICIES/README.md)
+
+**The distilled G1 student as a 4.7 MB NumPy file, ported by calculation to any humanoid of the same shape, plus the book that
+explains all of it: _Distilled Student Policy and Porting to New Robots — Without GPU Clusters_** [`TRANSFER_POLICIES/book/Distilled_Student_Policy_And_Porting.pdf`](TRANSFER_POLICIES/book/Distilled_Student_Policy_And_Porting.pdf)
+(45 pages, for undergraduate, graduate and PhD work). It is built on NVIDIA's ProtoMotions teacher and the Unitree G1, so a college
+team anywhere can build a complete humanoid stack on one laptop.
+
+| | |
+|---|---|
+| Student alone / with the MW flight computer (FBW_2) | 40/58 / **58/58** on held-out motions; physics look-ahead on 21 % of steps |
+| Port to a 1 ft, 10 kg robot of the G1 shape | matches the G1 to 8e-7 rad, by calculation, no retraining |
+| Port to NVIDIA Isaac | per-joint and per-simulator manifest with a 6-step checklist |
+| Fully calculated policy (no network) | 12/58 today: the open challenge to remove the shape restriction |
+
+**Democratization of humanoid bodies:** the distilled MW student runs on a half-size wood humanoid with no retraining, scoring 46/58
+alone in NVIDIA's evaluator. See [`TRANSFER_POLICIES/indigenous_robot/`](TRANSFER_POLICIES/indigenous_robot/README.md).
+
+All the code for this work (distillation, the FBW flight computer, the calculated policy, the hold harness and the book) lives in
+`TRANSFER_POLICIES/`, with every path set in one `env.sh`.
+
 **Where it stands, in simulation: an 8 MB student policy plus a physics flight computer completes 58 of 58 of NVIDIA's tests, as
 NVIDIA's own teacher does.\*** The flight computer is not yet fast enough for a real robot. Our near-real-time version completes 50 of
 58, and closing that gap is an open problem that we are publishing unfinished, so that you can try:

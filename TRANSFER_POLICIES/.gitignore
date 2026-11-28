@@ -1,0 +1,10 @@
+# derived from NVIDIA g1-bones-deploy weights: build locally (export_npz.py, port_policy.py)
+*.npz
+# build intermediates
+book/book.html
+# local data, never committed
+*.mjb
+runs/
+students/
+*.pyc
+__pycache__/

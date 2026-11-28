@@ -1,0 +1,410 @@
+[
+ [
+  "familiar",
+  0,
+  "$G1_LIB/proto_eval_familiar/locomotion_050_00.motion",
+  "locomotion_050",
+  "locomotion",
+  "A person walks forward and turns right."
+ ],
+ [
+  "familiar",
+  1,
+  "$G1_LIB/proto_eval_familiar/locomotion_040_00.motion",
+  "locomotion_040",
+  "locomotion",
+  "A person walks in a circle."
+ ],
+ [
+  "familiar",
+  2,
+  "$G1_LIB/proto_eval_familiar/exercise_020_00.motion",
+  "exercise_020",
+  "exercise",
+  "A person stretches the arms overhead."
+ ],
+ [
+  "familiar",
+  3,
+  "$G1_LIB/proto_eval_familiar/locomotion_070_00.motion",
+  "locomotion_070",
+  "locomotion",
+  "A person walks forward and stops."
+ ],
+ [
+  "familiar",
+  4,
+  "$G1_LIB/proto_eval_familiar/gesture_060_00.motion",
+  "gesture_060",
+  "gesture",
+  "A person points to the right."
+ ],
+ [
+  "familiar",
+  5,
+  "$G1_LIB/proto_eval_familiar/everyday_000_00.motion",
+  "everyday_000",
+  "everyday",
+  "A person picks something up from the floor."
+ ],
+ [
+  "familiar",
+  6,
+  "$G1_LIB/proto_eval_familiar/gesture_050_00.motion",
+  "gesture_050",
+  "gesture",
+  "A person nods and gestures while talking."
+ ],
+ [
+  "familiar",
+  7,
+  "$G1_LIB/proto_eval_familiar/locomotion_010_00.motion",
+  "locomotion_010",
+  "locomotion",
+  "A person walks quickly forward."
+ ],
+ [
+  "familiar",
+  8,
+  "$G1_LIB/proto_eval_familiar/everyday_030_00.motion",
+  "everyday_030",
+  "everyday",
+  "A person pulls a rope."
+ ],
+ [
+  "familiar",
+  9,
+  "$G1_LIB/proto_eval_familiar/locomotion_020_00.motion",
+  "locomotion_020",
+  "locomotion",
+  "A person walks backward."
+ ],
+ [
+  "familiar",
+  10,
+  "$G1_LIB/proto_eval_familiar/locomotion_000_00.motion",
+  "locomotion_000",
+  "locomotion",
+  "A person walks forward."
+ ],
+ [
+  "familiar",
+  11,
+  "$G1_LIB/proto_eval_familiar/locomotion_030_00.motion",
+  "locomotion_030",
+  "locomotion",
+  "A person sidesteps to the right."
+ ],
+ [
+  "familiar",
+  12,
+  "$G1_LIB/proto_eval_familiar/everyday_040_00.motion",
+  "everyday_040",
+  "everyday",
+  "A person catches a ball."
+ ],
+ [
+  "familiar",
+  13,
+  "$G1_LIB/proto_eval_familiar/everyday_050_00.motion",
+  "everyday_050",
+  "everyday",
+  "A person carries a box."
+ ],
+ [
+  "familiar",
+  14,
+  "$G1_LIB/proto_eval_familiar/exercise_060_00.motion",
+  "exercise_060",
+  "exercise",
+  "A person does calf raises."
+ ],
+ [
+  "familiar",
+  15,
+  "$G1_LIB/proto_eval_familiar/gesture_040_00.motion",
+  "gesture_040",
+  "gesture",
+  "A person crosses the arms."
+ ],
+ [
+  "familiar",
+  16,
+  "$G1_LIB/proto_eval_familiar/everyday_020_00.motion",
+  "everyday_020",
+  "everyday",
+  "A person stretches after waking up."
+ ],
+ [
+  "familiar",
+  17,
+  "$G1_LIB/proto_eval_familiar/gesture_020_00.motion",
+  "gesture_020",
+  "gesture",
+  "A person salutes."
+ ],
+ [
+  "familiar",
+  18,
+  "$G1_LIB/proto_eval_familiar/gesture_010_00.motion",
+  "gesture_010",
+  "gesture",
+  "A person points forward with the right arm."
+ ],
+ [
+  "familiar",
+  19,
+  "$G1_LIB/proto_eval_familiar/exercise_070_00.motion",
+  "exercise_070",
+  "exercise",
+  "A person shadow boxes."
+ ],
+ [
+  "familiar",
+  20,
+  "$G1_LIB/proto_eval_familiar/gesture_000_00.motion",
+  "gesture_000",
+  "gesture",
+  "A person waves with the right hand."
+ ],
+ [
+  "dance",
+  0,
+  "$G1_LIB/proto_eval_dance/dance_047_00.motion",
+  "dance_047",
+  "dance",
+  "A person does a robot dance slowly."
+ ],
+ [
+  "dance",
+  1,
+  "$G1_LIB/proto_eval_dance/dance_013_00.motion",
+  "dance_013",
+  "dance",
+  "A person dances with arm waves with big movements."
+ ],
+ [
+  "dance",
+  2,
+  "$G1_LIB/proto_eval_dance/dance_025_00.motion",
+  "dance_025",
+  "dance",
+  "A person does a twirl."
+ ],
+ [
+  "dance",
+  3,
+  "$G1_LIB/proto_eval_dance/dance_059_00.motion",
+  "dance_059",
+  "dance",
+  "A person dances with jumps in place."
+ ],
+ [
+  "dance",
+  4,
+  "$G1_LIB/proto_eval_dance/dance_005_00.motion",
+  "dance_005",
+  "dance",
+  "A person does a disco dance."
+ ],
+ [
+  "dance",
+  5,
+  "$G1_LIB/proto_eval_dance/dance_009_00.motion",
+  "dance_009",
+  "dance",
+  "A person does a disco dance in place."
+ ],
+ [
+  "dance",
+  6,
+  "$G1_LIB/proto_eval_dance/dance_040_00.motion",
+  "dance_040",
+  "dance",
+  "A person dances and claps."
+ ],
+ [
+  "dance",
+  7,
+  "$G1_LIB/proto_eval_dance/dance_062_00.motion",
+  "dance_062",
+  "dance",
+  "A person does a slow dance slowly."
+ ],
+ [
+  "dance",
+  8,
+  "$G1_LIB/proto_eval_dance/dance_010_00.motion",
+  "dance_010",
+  "dance",
+  "A person dances with arm waves."
+ ],
+ [
+  "dance",
+  9,
+  "$G1_LIB/proto_eval_dance/dance_034_00.motion",
+  "dance_034",
+  "dance",
+  "A person dances side to side in place."
+ ],
+ [
+  "dance",
+  10,
+  "$G1_LIB/proto_eval_dance/dance_014_00.motion",
+  "dance_014",
+  "dance",
+  "A person dances with arm waves in place."
+ ],
+ [
+  "dance",
+  11,
+  "$G1_LIB/proto_eval_dance/dance_061_00.motion",
+  "dance_061",
+  "dance",
+  "A person does a slow dance happily."
+ ],
+ [
+  "dance",
+  12,
+  "$G1_LIB/proto_eval_dance/dance_008_00.motion",
+  "dance_008",
+  "dance",
+  "A person does a disco dance with big movements."
+ ],
+ [
+  "dance",
+  13,
+  "$G1_LIB/proto_eval_dance/dance_038_00.motion",
+  "dance_038",
+  "dance",
+  "A person does a salsa step with big movements."
+ ],
+ [
+  "dance",
+  14,
+  "$G1_LIB/proto_eval_dance/dance_051_00.motion",
+  "dance_051",
+  "dance",
+  "A person shuffles the feet while dancing happily."
+ ],
+ [
+  "dance",
+  15,
+  "$G1_LIB/proto_eval_dance/dance_026_00.motion",
+  "dance_026",
+  "dance",
+  "A person does a twirl happily."
+ ],
+ [
+  "dance",
+  16,
+  "$G1_LIB/proto_eval_dance/dance_002_00.motion",
+  "dance_002",
+  "dance",
+  "A person dances energetically slowly."
+ ],
+ [
+  "dance",
+  17,
+  "$G1_LIB/proto_eval_dance/dance_017_00.motion",
+  "dance_017",
+  "dance",
+  "A person does a hip hop dance slowly."
+ ],
+ [
+  "dance",
+  18,
+  "$G1_LIB/proto_eval_dance/dance_000_00.motion",
+  "dance_000",
+  "dance",
+  "A person dances energetically."
+ ],
+ [
+  "dance",
+  19,
+  "$G1_LIB/proto_eval_dance/dance_006_00.motion",
+  "dance_006",
+  "dance",
+  "A person does a disco dance happily."
+ ],
+ [
+  "dance",
+  20,
+  "$G1_LIB/proto_eval_dance/dance_036_00.motion",
+  "dance_036",
+  "dance",
+  "A person does a salsa step happily."
+ ],
+ [
+  "dance",
+  21,
+  "$G1_LIB/proto_eval_dance/dance_027_00.motion",
+  "dance_027",
+  "dance",
+  "A person does a twirl slowly."
+ ],
+ [
+  "dance",
+  22,
+  "$G1_LIB/proto_eval_dance/dance_037_00.motion",
+  "dance_037",
+  "dance",
+  "A person does a salsa step slowly."
+ ],
+ [
+  "dance",
+  23,
+  "$G1_LIB/proto_eval_dance/dance_060_00.motion",
+  "dance_060",
+  "dance",
+  "A person does a slow dance."
+ ],
+ [
+  "dance",
+  24,
+  "$G1_LIB/proto_eval_dance/dance_048_00.motion",
+  "dance_048",
+  "dance",
+  "A person does a robot dance with big movements."
+ ],
+ [
+  "dance",
+  25,
+  "$G1_LIB/proto_eval_dance/dance_023_00.motion",
+  "dance_023",
+  "dance",
+  "A person sways to music with big movements."
+ ],
+ [
+  "dance",
+  26,
+  "$G1_LIB/proto_eval_dance/dance_063_00.motion",
+  "dance_063",
+  "dance",
+  "A person does a slow dance with big movements."
+ ],
+ [
+  "dance",
+  27,
+  "$G1_LIB/proto_eval_dance/dance_050_00.motion",
+  "dance_050",
+  "dance",
+  "A person shuffles the feet while dancing."
+ ],
+ [
+  "dance",
+  28,
+  "$G1_LIB/proto_eval_dance/dance_053_00.motion",
+  "dance_053",
+  "dance",
+  "A person shuffles the feet while dancing with big movements."
+ ],
+ [
+  "dance",
+  29,
+  "$G1_LIB/proto_eval_dance/dance_039_00.motion",
+  "dance_039",
+  "dance",
+  "A person does a salsa step in place."
+ ]
+]

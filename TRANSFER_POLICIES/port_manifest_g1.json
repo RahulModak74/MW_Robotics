@@ -1,0 +1,633 @@
+{
+ "robot": "Unitree G1 (29 actions)",
+ "control_hz": 50,
+ "observation": 349,
+ "actions": 29,
+ "simulators": {
+  "mujoco": {
+   "physics_hz": 1000,
+   "decimation": 20,
+   "asset": "mjcf/g1_holo_compat.xml"
+  },
+  "isaaclab": {
+   "physics_hz": 200,
+   "decimation": 4,
+   "asset": "the same MJCF, converted to USD by ProtoMotions",
+   "joint_order": "IsaacLab orders DOFs its own way: map by joint NAME to the 'index' above, never by position",
+   "quaternion": "xyzw (IsaacLab 3, same as ProtoMotions)",
+   "pd": "built-in implicit PD with the kp, kd, torque limits above",
+   "run": "ProtoMotions evaluator with --simulator isaaclab"
+  }
+ },
+ "joints": [
+  {
+   "index": 0,
+   "joint": "left_hip_pitch",
+   "parent": "pelvis",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -2.5307,
+    2.8798
+   ],
+   "standing_offset_rad": -0.312,
+   "action_scale_rad": 2.1902,
+   "kp_Nm_per_rad": 40.179,
+   "kd_Nms_per_rad": 2.5579,
+   "torque_limit_Nm": 88.0,
+   "mass_fraction": 0.04049
+  },
+  {
+   "index": 1,
+   "joint": "left_hip_roll",
+   "parent": "left_hip_pitch_link",
+   "axis_in_parent": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -0.5236,
+    2.9671
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 1.4026,
+   "kp_Nm_per_rad": 99.098,
+   "kd_Nms_per_rad": 6.3088,
+   "torque_limit_Nm": 139.0,
+   "mass_fraction": 0.04559
+  },
+  {
+   "index": 2,
+   "joint": "left_hip_yaw",
+   "parent": "left_hip_roll_link",
+   "axis_in_parent": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -2.7576,
+    2.7576
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 2.1902,
+   "kp_Nm_per_rad": 40.179,
+   "kd_Nms_per_rad": 2.5579,
+   "torque_limit_Nm": 88.0,
+   "mass_fraction": 0.05104
+  },
+  {
+   "index": 3,
+   "joint": "left_knee",
+   "parent": "left_hip_yaw_link",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -0.087267,
+    2.8798
+   ],
+   "standing_offset_rad": 0.669,
+   "action_scale_rad": 1.4026,
+   "kp_Nm_per_rad": 99.098,
+   "kd_Nms_per_rad": 6.3088,
+   "torque_limit_Nm": 139.0,
+   "mass_fraction": 0.05794
+  },
+  {
+   "index": 4,
+   "joint": "left_ankle_pitch",
+   "parent": "left_knee_link",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -0.87267,
+    0.5236
+   ],
+   "standing_offset_rad": -0.363,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 28.501,
+   "kd_Nms_per_rad": 1.8144,
+   "torque_limit_Nm": 50.0,
+   "mass_fraction": 0.00222
+  },
+  {
+   "index": 5,
+   "joint": "left_ankle_roll",
+   "parent": "left_ankle_pitch_link",
+   "axis_in_parent": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -0.2618,
+    0.2618
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 28.501,
+   "kd_Nms_per_rad": 1.8144,
+   "torque_limit_Nm": 50.0,
+   "mass_fraction": 0.01823
+  },
+  {
+   "index": 6,
+   "joint": "right_hip_pitch",
+   "parent": "pelvis",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -2.5307,
+    2.8798
+   ],
+   "standing_offset_rad": -0.312,
+   "action_scale_rad": 2.1902,
+   "kp_Nm_per_rad": 40.179,
+   "kd_Nms_per_rad": 2.5579,
+   "torque_limit_Nm": 88.0,
+   "mass_fraction": 0.04049
+  },
+  {
+   "index": 7,
+   "joint": "right_hip_roll",
+   "parent": "right_hip_pitch_link",
+   "axis_in_parent": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -2.9671,
+    0.5236
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 1.4026,
+   "kp_Nm_per_rad": 99.098,
+   "kd_Nms_per_rad": 6.3088,
+   "torque_limit_Nm": 139.0,
+   "mass_fraction": 0.04559
+  },
+  {
+   "index": 8,
+   "joint": "right_hip_yaw",
+   "parent": "right_hip_roll_link",
+   "axis_in_parent": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -2.7576,
+    2.7576
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 2.1902,
+   "kp_Nm_per_rad": 40.179,
+   "kd_Nms_per_rad": 2.5579,
+   "torque_limit_Nm": 88.0,
+   "mass_fraction": 0.05104
+  },
+  {
+   "index": 9,
+   "joint": "right_knee",
+   "parent": "right_hip_yaw_link",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -0.087267,
+    2.8798
+   ],
+   "standing_offset_rad": 0.669,
+   "action_scale_rad": 1.4026,
+   "kp_Nm_per_rad": 99.098,
+   "kd_Nms_per_rad": 6.3088,
+   "torque_limit_Nm": 139.0,
+   "mass_fraction": 0.05794
+  },
+  {
+   "index": 10,
+   "joint": "right_ankle_pitch",
+   "parent": "right_knee_link",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -0.87267,
+    0.5236
+   ],
+   "standing_offset_rad": -0.363,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 28.501,
+   "kd_Nms_per_rad": 1.8144,
+   "torque_limit_Nm": 50.0,
+   "mass_fraction": 0.00222
+  },
+  {
+   "index": 11,
+   "joint": "right_ankle_roll",
+   "parent": "right_ankle_pitch_link",
+   "axis_in_parent": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -0.2618,
+    0.2618
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 28.501,
+   "kd_Nms_per_rad": 1.8144,
+   "torque_limit_Nm": 50.0,
+   "mass_fraction": 0.01823
+  },
+  {
+   "index": 12,
+   "joint": "waist_yaw",
+   "parent": "pelvis",
+   "axis_in_parent": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -2.618,
+    2.618
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 2.1902,
+   "kp_Nm_per_rad": 40.179,
+   "kd_Nms_per_rad": 2.5579,
+   "torque_limit_Nm": 88.0,
+   "mass_fraction": 0.00642
+  },
+  {
+   "index": 13,
+   "joint": "waist_roll",
+   "parent": "waist_yaw_link",
+   "axis_in_parent": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -0.52,
+    0.52
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 28.501,
+   "kd_Nms_per_rad": 1.8144,
+   "torque_limit_Nm": 50.0,
+   "mass_fraction": 0.00258
+  },
+  {
+   "index": 14,
+   "joint": "waist_pitch",
+   "parent": "waist_roll_link",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -0.52,
+    0.52
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 28.501,
+   "kd_Nms_per_rad": 1.8144,
+   "torque_limit_Nm": 50.0,
+   "mass_fraction": 0.23446
+  },
+  {
+   "index": 15,
+   "joint": "left_shoulder_pitch",
+   "parent": "torso_link",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -3.0892,
+    2.6704
+   ],
+   "standing_offset_rad": 0.2,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 14.251,
+   "kd_Nms_per_rad": 0.9072,
+   "torque_limit_Nm": 25.0,
+   "mass_fraction": 0.02153
+  },
+  {
+   "index": 16,
+   "joint": "left_shoulder_roll",
+   "parent": "left_shoulder_pitch_link",
+   "axis_in_parent": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -1.5882,
+    2.2515
+   ],
+   "standing_offset_rad": 0.2,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 14.251,
+   "kd_Nms_per_rad": 0.9072,
+   "torque_limit_Nm": 25.0,
+   "mass_fraction": 0.01928
+  },
+  {
+   "index": 17,
+   "joint": "left_shoulder_yaw",
+   "parent": "left_shoulder_roll_link",
+   "axis_in_parent": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -2.618,
+    2.618
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 14.251,
+   "kd_Nms_per_rad": 0.9072,
+   "torque_limit_Nm": 25.0,
+   "mass_fraction": 0.02201
+  },
+  {
+   "index": 18,
+   "joint": "left_elbow",
+   "parent": "left_shoulder_yaw_link",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -1.0472,
+    2.0944
+   ],
+   "standing_offset_rad": 0.6,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 14.251,
+   "kd_Nms_per_rad": 0.9072,
+   "torque_limit_Nm": 25.0,
+   "mass_fraction": 0.01799
+  },
+  {
+   "index": 19,
+   "joint": "left_wrist_roll",
+   "parent": "left_elbow_link",
+   "axis_in_parent": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -1.97222,
+    1.97222
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 14.251,
+   "kd_Nms_per_rad": 0.9072,
+   "torque_limit_Nm": 25.0,
+   "mass_fraction": 0.00256
+  },
+  {
+   "index": 20,
+   "joint": "left_wrist_pitch",
+   "parent": "left_wrist_roll_link",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -1.61443,
+    1.61443
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 0.298,
+   "kp_Nm_per_rad": 16.778,
+   "kd_Nms_per_rad": 1.0681,
+   "torque_limit_Nm": 5.0,
+   "mass_fraction": 0.01452
+  },
+  {
+   "index": 21,
+   "joint": "left_wrist_yaw",
+   "parent": "left_wrist_pitch_link",
+   "axis_in_parent": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -1.61443,
+    1.61443
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 0.298,
+   "kp_Nm_per_rad": 16.778,
+   "kd_Nms_per_rad": 1.0681,
+   "torque_limit_Nm": 5.0,
+   "mass_fraction": 0.00763
+  },
+  {
+   "index": 22,
+   "joint": "right_shoulder_pitch",
+   "parent": "torso_link",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -3.0892,
+    2.6704
+   ],
+   "standing_offset_rad": 0.2,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 14.251,
+   "kd_Nms_per_rad": 0.9072,
+   "torque_limit_Nm": 25.0,
+   "mass_fraction": 0.02153
+  },
+  {
+   "index": 23,
+   "joint": "right_shoulder_roll",
+   "parent": "right_shoulder_pitch_link",
+   "axis_in_parent": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -2.2515,
+    1.5882
+   ],
+   "standing_offset_rad": -0.2,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 14.251,
+   "kd_Nms_per_rad": 0.9072,
+   "torque_limit_Nm": 25.0,
+   "mass_fraction": 0.01928
+  },
+  {
+   "index": 24,
+   "joint": "right_shoulder_yaw",
+   "parent": "right_shoulder_roll_link",
+   "axis_in_parent": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -2.618,
+    2.618
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 14.251,
+   "kd_Nms_per_rad": 0.9072,
+   "torque_limit_Nm": 25.0,
+   "mass_fraction": 0.02201
+  },
+  {
+   "index": 25,
+   "joint": "right_elbow",
+   "parent": "right_shoulder_yaw_link",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -1.0472,
+    2.0944
+   ],
+   "standing_offset_rad": 0.6,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 14.251,
+   "kd_Nms_per_rad": 0.9072,
+   "torque_limit_Nm": 25.0,
+   "mass_fraction": 0.01799
+  },
+  {
+   "index": 26,
+   "joint": "right_wrist_roll",
+   "parent": "right_elbow_link",
+   "axis_in_parent": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -1.97222,
+    1.97222
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 1.7543,
+   "kp_Nm_per_rad": 14.251,
+   "kd_Nms_per_rad": 0.9072,
+   "torque_limit_Nm": 25.0,
+   "mass_fraction": 0.00256
+  },
+  {
+   "index": 27,
+   "joint": "right_wrist_pitch",
+   "parent": "right_wrist_roll_link",
+   "axis_in_parent": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -1.61443,
+    1.61443
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 0.298,
+   "kp_Nm_per_rad": 16.778,
+   "kd_Nms_per_rad": 1.0681,
+   "torque_limit_Nm": 5.0,
+   "mass_fraction": 0.01452
+  },
+  {
+   "index": 28,
+   "joint": "right_wrist_yaw",
+   "parent": "right_wrist_pitch_link",
+   "axis_in_parent": [
+    0.0,
+    0.0,
+    1.0
+   ],
+   "positive_direction": "right-hand rule about axis_in_parent",
+   "limit_rad": [
+    -1.61443,
+    1.61443
+   ],
+   "standing_offset_rad": 0.0,
+   "action_scale_rad": 0.298,
+   "kp_Nm_per_rad": 16.778,
+   "kd_Nms_per_rad": 1.0681,
+   "torque_limit_Nm": 5.0,
+   "mass_fraction": 0.00763
+  }
+ ]
+}
