@@ -1,0 +1,1150 @@
+{
+ "quiet": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 1.0,
+    "passed": false,
+    "track_err_rad": 0.1896
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.22,
+    "passed": false,
+    "track_err_rad": 0.1947
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.82,
+    "passed": false,
+    "track_err_rad": 0.1725
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.36,
+    "passed": false,
+    "track_err_rad": 0.0538
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.34,
+    "passed": false,
+    "track_err_rad": 0.0522
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.38,
+    "passed": false,
+    "track_err_rad": 0.0561
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0046
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0043
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0035
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0058
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0051
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0047
+   }
+  ]
+ },
+ "joint sensor noise 0.01 rad, 0.2 rad/s": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 0.76,
+    "passed": false,
+    "track_err_rad": 0.1724
+   },
+   {
+    "seed": 1,
+    "stood_s": 0.7,
+    "passed": false,
+    "track_err_rad": 0.1522
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.78,
+    "passed": false,
+    "track_err_rad": 0.1611
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.36,
+    "passed": false,
+    "track_err_rad": 0.0538
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.34,
+    "passed": false,
+    "track_err_rad": 0.0522
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.38,
+    "passed": false,
+    "track_err_rad": 0.0561
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 16.52,
+    "passed": false,
+    "track_err_rad": 0.0145
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0069
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0056
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0083
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0067
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0063
+   }
+  ]
+ },
+ "tilt error 1 deg": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 1.0,
+    "passed": false,
+    "track_err_rad": 0.1896
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.22,
+    "passed": false,
+    "track_err_rad": 0.1947
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.82,
+    "passed": false,
+    "track_err_rad": 0.1725
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.36,
+    "passed": false,
+    "track_err_rad": 0.0538
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.34,
+    "passed": false,
+    "track_err_rad": 0.0522
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.38,
+    "passed": false,
+    "track_err_rad": 0.0561
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0055
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0048
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0043
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0064
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0057
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0053
+   }
+  ]
+ },
+ "delay 20 ms": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 0.8,
+    "passed": false,
+    "track_err_rad": 0.1654
+   },
+   {
+    "seed": 1,
+    "stood_s": 0.88,
+    "passed": false,
+    "track_err_rad": 0.1778
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.66,
+    "passed": false,
+    "track_err_rad": 0.1439
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.36,
+    "passed": false,
+    "track_err_rad": 0.0538
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.34,
+    "passed": false,
+    "track_err_rad": 0.0522
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.38,
+    "passed": false,
+    "track_err_rad": 0.0561
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0048
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0044
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0036
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.006
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0053
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0049
+   }
+  ]
+ },
+ "delay 40 ms": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 0.94,
+    "passed": false,
+    "track_err_rad": 0.1705
+   },
+   {
+    "seed": 1,
+    "stood_s": 0.92,
+    "passed": false,
+    "track_err_rad": 0.1772
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.86,
+    "passed": false,
+    "track_err_rad": 0.1782
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.36,
+    "passed": false,
+    "track_err_rad": 0.0537
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.34,
+    "passed": false,
+    "track_err_rad": 0.0522
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.38,
+    "passed": false,
+    "track_err_rad": 0.0561
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.005
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0046
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0038
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0063
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0056
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0052
+   }
+  ]
+ },
+ "motors 15 % weak": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 1.26,
+    "passed": false,
+    "track_err_rad": 0.1881
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.06,
+    "passed": false,
+    "track_err_rad": 0.2011
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.02,
+    "passed": false,
+    "track_err_rad": 0.181
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.34,
+    "passed": false,
+    "track_err_rad": 0.0756
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.32,
+    "passed": false,
+    "track_err_rad": 0.0737
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.36,
+    "passed": false,
+    "track_err_rad": 0.0792
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0077
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0072
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0067
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0083
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0076
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0074
+   }
+  ]
+ },
+ "motors 15 % strong": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 0.98,
+    "passed": false,
+    "track_err_rad": 0.182
+   },
+   {
+    "seed": 1,
+    "stood_s": 0.9,
+    "passed": false,
+    "track_err_rad": 0.1784
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.68,
+    "passed": false,
+    "track_err_rad": 0.1433
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.38,
+    "passed": false,
+    "track_err_rad": 0.0433
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.36,
+    "passed": false,
+    "track_err_rad": 0.0422
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.4,
+    "passed": false,
+    "track_err_rad": 0.0445
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0057
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.005
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0046
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0063
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0055
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0051
+   }
+  ]
+ },
+ "+3 kg on torso": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 1.0,
+    "passed": false,
+    "track_err_rad": 0.2007
+   },
+   {
+    "seed": 1,
+    "stood_s": 0.86,
+    "passed": false,
+    "track_err_rad": 0.1909
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.82,
+    "passed": false,
+    "track_err_rad": 0.1745
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.46,
+    "passed": false,
+    "track_err_rad": 0.0721
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.42,
+    "passed": false,
+    "track_err_rad": 0.0699
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.5,
+    "passed": false,
+    "track_err_rad": 0.0758
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0048
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0045
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0037
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.006
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0053
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0048
+   }
+  ]
+ },
+ "+6 kg on torso": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 1.08,
+    "passed": false,
+    "track_err_rad": 0.2163
+   },
+   {
+    "seed": 1,
+    "stood_s": 0.84,
+    "passed": false,
+    "track_err_rad": 0.1912
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.78,
+    "passed": false,
+    "track_err_rad": 0.1781
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.64,
+    "passed": false,
+    "track_err_rad": 0.084
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.56,
+    "passed": false,
+    "track_err_rad": 0.0814
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.7,
+    "passed": false,
+    "track_err_rad": 0.091
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0055
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.005
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0044
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0064
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0057
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0052
+   }
+  ]
+ },
+ "+2 kg in the right hand": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 1.26,
+    "passed": false,
+    "track_err_rad": 0.2255
+   },
+   {
+    "seed": 1,
+    "stood_s": 0.88,
+    "passed": false,
+    "track_err_rad": 0.1983
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.8,
+    "passed": false,
+    "track_err_rad": 0.188
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.24,
+    "passed": false,
+    "track_err_rad": 0.0665
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.24,
+    "passed": false,
+    "track_err_rad": 0.0657
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.26,
+    "passed": false,
+    "track_err_rad": 0.0684
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0166
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0157
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0164
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0182
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0168
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0175
+   }
+  ]
+ },
+ "slippery floor (friction 0.4)": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 0.94,
+    "passed": false,
+    "track_err_rad": 0.1847
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.22,
+    "passed": false,
+    "track_err_rad": 0.1952
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.84,
+    "passed": false,
+    "track_err_rad": 0.1774
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.36,
+    "passed": false,
+    "track_err_rad": 0.0538
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.34,
+    "passed": false,
+    "track_err_rad": 0.0522
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.38,
+    "passed": false,
+    "track_err_rad": 0.0561
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0046
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0043
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0035
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0058
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0051
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0047
+   }
+  ]
+ },
+ "shoves every 3 s, up to 0.15 m/s": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 1.0,
+    "passed": false,
+    "track_err_rad": 0.1896
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.22,
+    "passed": false,
+    "track_err_rad": 0.1947
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.82,
+    "passed": false,
+    "track_err_rad": 0.1725
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.36,
+    "passed": false,
+    "track_err_rad": 0.0538
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.34,
+    "passed": false,
+    "track_err_rad": 0.0522
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.38,
+    "passed": false,
+    "track_err_rad": 0.0561
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0052
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0049
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0044
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0063
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0057
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0054
+   }
+  ]
+ },
+ "shoves every 3 s, up to 0.20 m/s": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 1.0,
+    "passed": false,
+    "track_err_rad": 0.1896
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.22,
+    "passed": false,
+    "track_err_rad": 0.1947
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.82,
+    "passed": false,
+    "track_err_rad": 0.1725
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.36,
+    "passed": false,
+    "track_err_rad": 0.0538
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.34,
+    "passed": false,
+    "track_err_rad": 0.0522
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.38,
+    "passed": false,
+    "track_err_rad": 0.0561
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0058
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0052
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0051
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0071
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.006
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.006
+   }
+  ]
+ },
+ "all at once: noise, 20 ms, 10 % weak, +2 kg, shoves 0.10": {
+  "old": [
+   {
+    "seed": 0,
+    "stood_s": 0.66,
+    "passed": false,
+    "track_err_rad": 0.1635
+   },
+   {
+    "seed": 1,
+    "stood_s": 0.76,
+    "passed": false,
+    "track_err_rad": 0.1791
+   },
+   {
+    "seed": 2,
+    "stood_s": 0.7,
+    "passed": false,
+    "track_err_rad": 0.1651
+   }
+  ],
+  "hold": [
+   {
+    "seed": 0,
+    "stood_s": 1.42,
+    "passed": false,
+    "track_err_rad": 0.0787
+   },
+   {
+    "seed": 1,
+    "stood_s": 1.38,
+    "passed": false,
+    "track_err_rad": 0.0767
+   },
+   {
+    "seed": 2,
+    "stood_s": 1.46,
+    "passed": false,
+    "track_err_rad": 0.0826
+   }
+  ],
+  "prior": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0087
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0088
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0079
+   }
+  ],
+  "trained": [
+   {
+    "seed": 0,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0094
+   },
+   {
+    "seed": 1,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0094
+   },
+   {
+    "seed": 2,
+    "stood_s": 30.0,
+    "passed": true,
+    "track_err_rad": 0.0087
+   }
+  ]
+ }
+}

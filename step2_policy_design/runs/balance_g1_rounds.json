@@ -1,0 +1,52 @@
+[
+ {
+  "round": 0,
+  "notes_before": 0,
+  "stood_s": 20.0,
+  "fell": false,
+  "track_err_rad": 0.004,
+  "lean_deg": -0.03,
+  "pred_rmse_q": 0.0013,
+  "pred_rmse_qd": 0.0826
+ },
+ {
+  "round": 1,
+  "notes_before": 999,
+  "stood_s": 20.0,
+  "fell": false,
+  "track_err_rad": 0.0055,
+  "lean_deg": 0.02,
+  "pred_rmse_q": 0.000917,
+  "pred_rmse_qd": 0.0547
+ },
+ {
+  "round": 2,
+  "notes_before": 1998,
+  "stood_s": 20.0,
+  "fell": false,
+  "track_err_rad": 0.0054,
+  "lean_deg": -0.03,
+  "pred_rmse_q": 0.000869,
+  "pred_rmse_qd": 0.0516
+ },
+ {
+  "round": 3,
+  "notes_before": 2997,
+  "stood_s": 20.0,
+  "fell": false,
+  "track_err_rad": 0.0053,
+  "lean_deg": -0.02,
+  "pred_rmse_q": 0.000821,
+  "pred_rmse_qd": 0.0489
+ },
+ {
+  "round": 4,
+  "notes_before": 3996,
+  "stood_s": 20.0,
+  "fell": false,
+  "track_err_rad": 0.0053,
+  "lean_deg": -0.02,
+  "pred_rmse_q": 0.000791,
+  "pred_rmse_qd": 0.0473
+ }
+]
