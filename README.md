@@ -4,7 +4,7 @@
 
 - [*MW\*: A New Mathematical Solver*](MW_Solver_Edition5.pdf): one book, Edition 5: GPU cluster or CPU? State-space reduction, multiphysics by adding priors (GR + QM on one manifold), Kerr black holes at up to 10⁹ below the cluster bill, Regime 2 (General Relativity rediscovered from the 1915 sky), batteries, radio, quantum and robotics, on ordinary CPUs
 - [*MW\* Robotics: Distilled Student Policy and Porting to New Robots, Without GPU Clusters*](MW_Robotics.pdf): from an NVIDIA teacher to a 4.7 MB student that runs on a CPU, moved onto new humanoids by calculation
-- [*Rediscovering General Relativity*](Rediscovering_General_Relativity_MW_Book.pdf): MW\* finds Einstein's gravity from four numbers measured in 1895. First a whole family of Einstein-like universes, then one survivor, plus a blind battery test that called lithium plating before the envelope was opened. Code: [REDISCOVER_GR_REGIME2](https://github.com/RahulModak74/REDISCOVER_GR_REGIME2)
+- *Rediscovering General Relativity* is now **Part 5 (Chapters 19–20)** of [*MW\*: A New Mathematical Solver*, Edition 5](MW_Solver_Edition5.pdf): Einstein's gravity found from four numbers measured in 1895, a family of Einstein-like universes, one survivor, and a blind battery test that called lithium plating before the envelope was opened. Code: [REDISCOVER_GR_REGIME2](https://github.com/RahulModak74/REDISCOVER_GR_REGIME2)
 
 *\*MW = Modak–Walawalkar framework (Rahul Modak and Dr Rahul Walawalkar).*
 
